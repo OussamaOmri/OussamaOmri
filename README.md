@@ -1,6 +1,6 @@
 # Oussama Omri
 
-Mechatronics engineering student at **ENICarthage** (Tunisia), second of three years, graduating summer 2028. I build robots and embedded systems, and I like projects where software, electronics and a bit of machine learning have to work together.
+Mechatronics engineering student at **ENICarthage** (Tunisia), graduating summer 2028. I build robots and embedded systems, and I like projects where software, electronics and a bit of machine learning have to work together.
 
 **Looking for:** a summer 2027 internship (June start, 1 to 3 months) in **embedded systems and robotics**, in France, Germany or remote.
 
